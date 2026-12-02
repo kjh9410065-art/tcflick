@@ -58,25 +58,25 @@ main{padding:70px 0}.eyebrow{display:inline-flex;padding:7px 12px;border:1px sol
 <main><div class="wrap">
 <span class="eyebrow">NOTICE</span>
 <h1>공지사항</h1>
-<p class="lead">TCFLiCK의 서비스 업데이트와 주요 소식을 안내합니다.</p>
-<div class="categories" role="tablist" aria-label="공지사항 카테고리">
-<button class="category active" data-category="all">전체</button>
-<button class="category" data-category="TCFLiCK">TCFLiCK</button>
-<button class="category" data-category="MINGKA">MINGKA</button>
-<button class="category" data-category="NOVIQ">NOVIQ</button>
-<button class="category" data-category="NERDING">NERDING</button>
-<button class="category" data-category="MOVOKA">MOVOKA</button>
-<button class="category" data-category="MUNSUDAM">문서담</button>
-<button class="category" data-category="FLICKPHOTO">FLiCK Photo</button>
+<p class="lead">서비스별 카테고리를 선택해 각 사이트의 업데이트 내역을 확인하세요.</p>
+<div class="categories" role="group" aria-label="서비스별 공지사항 카테고리">
+<button class="category active" data-category="all" aria-pressed="true">전체</button>
+<button class="category" data-category="TCFLiCK" aria-pressed="false">TCFLiCK</button>
+<button class="category" data-category="MINGKA" aria-pressed="false">MINGKA</button>
+<button class="category" data-category="NOVIQ" aria-pressed="false">NOVIQ</button>
+<button class="category" data-category="NERDING" aria-pressed="false">NERDING</button>
+<button class="category" data-category="MOVOKA" aria-pressed="false">MOVOKA</button>
+<button class="category" data-category="MUNSUDAM" aria-pressed="false">문서담</button>
+<button class="category" data-category="FLICKPHOTO" aria-pressed="false">FLiCK Photo</button>
 </div>
 <div class="notice-list">
-<details class="notice" data-category="TCFLiCK" id="update-2026-12-02" open><summary><span><span class="notice-category">TCFLiCK</span>2026년 12월 서비스 기능 업데이트 안내 — 7개 사이트 개선</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>티씨플릭과 하위 서비스의 신규 기능을 공개했습니다. 기존 서비스의 핵심 사용 방식은 유지하면서 검색·비교·저장·편집 등 실용 기능을 강화했습니다.</p><p style="margin-top:12px"><strong>TCFLiCK</strong> — 원하는 작업으로 하위 서비스 기능을 찾는 통합 검색을 추가했습니다.</p><p style="margin-top:8px"><strong>MINGKA</strong> — 차량 이용 조건 저장·비교 및 CSV 내려받기 기능을 추가했습니다.</p><p style="margin-top:8px"><strong>NERDING</strong> — 목표별 AI 작업 순서와 여러 도구 조합을 추천합니다.</p><p style="margin-top:8px"><strong>MOVOKA</strong> — 관심 공연·월별 달력·캘린더 일정 저장을 지원합니다.</p><p style="margin-top:8px"><strong>NOVIQ</strong> — 온라인 판매자 순수익 및 광고 ROAS 계산기를 추가했습니다.</p><p style="margin-top:8px"><strong>문서담</strong> — 문서에 손그림 서명과 도장·로고 이미지를 첨부할 수 있습니다.</p><p style="margin-top:8px"><strong>FLiCK Photo</strong> — 사진 대표색 추출 및 HEX·RGB 색상 코드 복사를 지원합니다.</p><p style="margin-top:15px">아래에서 서비스별 변경 내용을 확인할 수 있으며, 각 공지에서 실제 도구로 이동할 수 있습니다.</p></div></details>
-<details class="notice" data-category="MINGKA"><summary><span><span class="notice-category">MINGKA</span>차량 이용 조건별 시나리오 비교 기능 추가</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>차량 구매·장기렌트·리스 총비용 비교 화면에서 서로 다른 이용 조건을 최대 6개까지 브라우저에 저장할 수 있습니다.</p><p style="margin-top:10px">각 시나리오의 기간 총비용과 월평균 비용을 막대 비교로 확인하고, 저장된 결과를 CSV 파일로 내려받을 수 있습니다. 실제 견적이 아닌 입력 조건에 따른 참고용 계산입니다.</p><p style="margin-top:13px"><a href="https://mingka.tcflick.com/total-cost-compare.html" style="color:var(--blue);font-weight:900">차량 비용 비교 기능 이용하기 →</a></p></div></details>
-<details class="notice" data-category="NOVIQ"><summary><span><span class="notice-category">NOVIQ</span>온라인 판매자 순수익·광고 ROAS 계산기 공개</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>판매가와 매입원가, 플랫폼·결제 수수료, 판매자 부담 배송비, 포장비, 주문당 광고비 및 예상 반품 손실을 반영하는 신규 계산기를 추가했습니다.</p><p style="margin-top:10px">주문당 예상 순이익과 순이익률, 손익분기 판매가, 목표 순이익 달성 판매가, 광고 ROAS를 함께 확인할 수 있습니다. 실제 세금·정산 조건은 별도로 확인해야 합니다.</p><p style="margin-top:13px"><a href="https://noviq.tcflick.com/seller-profit.html" style="color:var(--blue);font-weight:900">판매자 순수익 계산기 이용하기 →</a></p></div></details>
-<details class="notice" data-category="NERDING"><summary><span><span class="notice-category">NERDING</span>AI 도구 조합 추천 기능 공개</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>쇼츠·짧은 영상 제작, 상품 이미지·상세페이지, 자료 조사·보고서, AI 챗봇·웹 서비스 구축을 단계별 작업 흐름으로 안내합니다.</p><p style="margin-top:10px">무료 시작 우선·쉬운 사용 우선·비용 부담 적게 중 선택 기준을 바꾸고, 단계별 권장 도구·대안·공식 사이트 링크를 확인할 수 있습니다. 실제 도구의 자동 연동 기능은 아닙니다.</p><p style="margin-top:13px"><a href="https://nerding.tcflick.com/workflow/" style="color:var(--blue);font-weight:900">AI 작업 조합 추천 이용하기 →</a></p></div></details>
-<details class="notice" data-category="MOVOKA"><summary><span><span class="notice-category">MOVOKA</span>관심 공연 저장과 일정표 기능 추가</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>공연 카드에서 관심 공연을 브라우저에 저장하고, 월별 달력에서 저장한 공연의 진행 기간을 확인할 수 있습니다.</p><p style="margin-top:10px">공연기간 안에서 관람 예정일을 선택해 캘린더 파일(.ics)로 내려받을 수 있습니다. 회차 시간 정보가 제공되지 않아 종일 일정으로 저장되므로 정확한 관람 시간은 예매처에서 확인해 주세요.</p><p style="margin-top:13px"><a href="https://movoka.tcflick.com/" style="color:var(--blue);font-weight:900">관심 공연·일정표 이용하기 →</a></p></div></details>
-<details class="notice" data-category="MUNSUDAM"><summary><span><span class="notice-category">문서담</span>손그림 서명·도장 이미지 삽입 기능 추가</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>문서 작성 화면에서 마우스나 손가락으로 서명을 직접 그리거나 도장·회사 로고 이미지를 첨부할 수 있도록 개선했습니다.</p><p style="margin-top:10px">첨부한 이미지는 문서 미리보기와 인쇄 화면에 포함됩니다. PDF 보관은 인쇄 창의 ‘PDF로 저장’을 이용해 주세요. 그림 삽입 기능이며 별도의 본인 인증 또는 인증된 전자서명 서비스는 아닙니다.</p><p style="margin-top:13px"><a href="https://munsudam.tcflick.com/" style="color:var(--blue);font-weight:900">문서 작성 및 서명 기능 이용하기 →</a></p></div></details>
-<details class="notice" data-category="FLICKPHOTO"><summary><span><span class="notice-category">FLiCK Photo</span>사진 대표색·컬러 팔레트 추출 기능 추가</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>편집 스튜디오에 ‘색상 추출’ 도구를 추가했습니다. 선택한 사진의 현재 편집 결과를 분석해 주요 색상 팔레트를 보여줍니다.</p><p style="margin-top:10px">각 색상의 HEX·RGB 값을 확인하고 HEX 색상 코드와 CSS 변수 형태의 팔레트를 복사할 수 있습니다. 사진 처리는 브라우저에서 진행됩니다.</p><p style="margin-top:13px"><a href="https://photo.tcflick.com/" style="color:var(--blue);font-weight:900">플릭포토 색상 추출 이용하기 →</a></p></div></details>
+<details class="notice" data-category="TCFLiCK" id="update-2026-12-02-tcflick"><summary><span><span class="notice-category">TCFLiCK</span>하위 서비스 통합 검색 기능 추가</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>티씨플릭 홈페이지에서 서비스 이름을 몰라도 원하는 작업을 입력해 관련 기능을 찾을 수 있도록 통합 검색 기능을 추가했습니다.</p><p style="margin-top:10px">‘퇴직금 계산’, ‘이미지 압축’, ‘공연’, ‘AI 추천’ 등으로 검색하면 관련 서비스의 기능 이름과 설명이 나타나며 해당 도구로 바로 이동할 수 있습니다. 검색어는 브라우저에서 처리합니다.</p><p style="margin-top:13px"><a href="/#find-service" style="color:var(--blue);font-weight:900">통합 서비스 검색 이용하기 →</a></p></div></details>
+<details class="notice" data-category="MINGKA" id="update-2026-12-02-mingka"><summary><span><span class="notice-category">MINGKA</span>차량 이용 조건별 시나리오 비교 기능 추가</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>차량 구매·장기렌트·리스 총비용 비교 화면에서 서로 다른 이용 조건을 최대 6개까지 브라우저에 저장할 수 있습니다.</p><p style="margin-top:10px">각 시나리오의 기간 총비용과 월평균 비용을 막대 비교로 확인하고, 저장된 결과를 CSV 파일로 내려받을 수 있습니다. 실제 견적이 아닌 입력 조건에 따른 참고용 계산입니다.</p><p style="margin-top:13px"><a href="https://mingka.tcflick.com/total-cost-compare.html" style="color:var(--blue);font-weight:900">차량 비용 비교 기능 이용하기 →</a></p></div></details>
+<details class="notice" data-category="NOVIQ" id="update-2026-12-02-noviq"><summary><span><span class="notice-category">NOVIQ</span>온라인 판매자 순수익·광고 ROAS 계산기 공개</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>판매가와 매입원가, 플랫폼·결제 수수료, 판매자 부담 배송비, 포장비, 주문당 광고비 및 예상 반품 손실을 반영하는 신규 계산기를 추가했습니다.</p><p style="margin-top:10px">주문당 예상 순이익과 순이익률, 손익분기 판매가, 목표 순이익 달성 판매가, 광고 ROAS를 함께 확인할 수 있습니다. 실제 세금·정산 조건은 별도로 확인해야 합니다.</p><p style="margin-top:13px"><a href="https://noviq.tcflick.com/seller-profit.html" style="color:var(--blue);font-weight:900">판매자 순수익 계산기 이용하기 →</a></p></div></details>
+<details class="notice" data-category="NERDING" id="update-2026-12-02-nerding"><summary><span><span class="notice-category">NERDING</span>AI 도구 조합 추천 기능 공개</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>쇼츠·짧은 영상 제작, 상품 이미지·상세페이지, 자료 조사·보고서, AI 챗봇·웹 서비스 구축을 단계별 작업 흐름으로 안내합니다.</p><p style="margin-top:10px">무료 시작 우선·쉬운 사용 우선·비용 부담 적게 중 선택 기준을 바꾸고, 단계별 권장 도구·대안·공식 사이트 링크를 확인할 수 있습니다. 실제 도구의 자동 연동 기능은 아닙니다.</p><p style="margin-top:13px"><a href="https://nerding.tcflick.com/workflow/" style="color:var(--blue);font-weight:900">AI 작업 조합 추천 이용하기 →</a></p></div></details>
+<details class="notice" data-category="MOVOKA" id="update-2026-12-02-movoka"><summary><span><span class="notice-category">MOVOKA</span>관심 공연 저장과 일정표 기능 추가</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>공연 카드에서 관심 공연을 브라우저에 저장하고, 월별 달력에서 저장한 공연의 진행 기간을 확인할 수 있습니다.</p><p style="margin-top:10px">공연기간 안에서 관람 예정일을 선택해 캘린더 파일(.ics)로 내려받을 수 있습니다. 회차 시간 정보가 제공되지 않아 종일 일정으로 저장되므로 정확한 관람 시간은 예매처에서 확인해 주세요.</p><p style="margin-top:13px"><a href="https://movoka.tcflick.com/" style="color:var(--blue);font-weight:900">관심 공연·일정표 이용하기 →</a></p></div></details>
+<details class="notice" data-category="MUNSUDAM" id="update-2026-12-02-munsudam"><summary><span><span class="notice-category">문서담</span>손그림 서명·도장 이미지 삽입 기능 추가</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>문서 작성 화면에서 마우스나 손가락으로 서명을 직접 그리거나 도장·회사 로고 이미지를 첨부할 수 있도록 개선했습니다.</p><p style="margin-top:10px">첨부한 이미지는 문서 미리보기와 인쇄 화면에 포함됩니다. PDF 보관은 인쇄 창의 ‘PDF로 저장’을 이용해 주세요. 그림 삽입 기능이며 별도의 본인 인증 또는 인증된 전자서명 서비스는 아닙니다.</p><p style="margin-top:13px"><a href="https://munsudam.tcflick.com/" style="color:var(--blue);font-weight:900">문서 작성 및 서명 기능 이용하기 →</a></p></div></details>
+<details class="notice" data-category="FLICKPHOTO" id="update-2026-12-02-flickphoto"><summary><span><span class="notice-category">FLiCK Photo</span>사진 대표색·컬러 팔레트 추출 기능 추가</span></summary><div class="notice-body"><span class="date">2026.12.02</span><p>편집 스튜디오에 ‘색상 추출’ 도구를 추가했습니다. 선택한 사진의 현재 편집 결과를 분석해 주요 색상 팔레트를 보여줍니다.</p><p style="margin-top:10px">각 색상의 HEX·RGB 값을 확인하고 HEX 색상 코드와 CSS 변수 형태의 팔레트를 복사할 수 있습니다. 사진 처리는 브라우저에서 진행됩니다.</p><p style="margin-top:13px"><a href="https://photo.tcflick.com/" style="color:var(--blue);font-weight:900">플릭포토 색상 추출 이용하기 →</a></p></div></details>
 
 <details class="notice" data-category="TCFLiCK"><summary><span><span class="notice-category">TCFLiCK</span>하위 사이트 운영 업데이트 및 신규 기능 검토 안내</span></summary><div class="notice-body"><span class="date">2026.10.26</span><p>밍카·노빅·너딩·모보카·문서담의 기존 서비스 디자인과 핵심 기능을 유지하면서 검색·안정성·서비스 안내를 개선했습니다. 최근 공개 검토했던 별도 신규 기능 화면은 사용자 요청에 따라 운영에서 철회하고 미리보기로만 보관하고 있습니다. 현재 운영 사이트와 검토 중인 기능을 구분하여 안내합니다.</p><p style="margin-top:12px"><a href="/services" style="color:var(--blue);font-weight:900">현재 운영 중인 서비스 보기 →</a></p></div></details>
 <details class="notice" data-category="MINGKA"><summary><span><span class="notice-category">MINGKA</span>밍카 검색 노출과 차량 이용 안내 개선</span></summary><div class="notice-body"><span class="date">2026.10.26</span><p>밍카(MINGKA)의 한글·영문 서비스명 안내 및 검색 공유 정보를 정리하고, 기존 장기렌트·리스 비교와 차량 이용 관련 가이드로 이동하는 경로를 유지했습니다. 별도 차량 예산 시뮬레이터는 운영 배포가 아닌 미리보기 검토 상태입니다.</p><p style="margin-top:12px"><a href="https://mingka.tcflick.com/" style="color:var(--blue);font-weight:900">밍카 운영 사이트 →</a></p></div></details>
@@ -102,19 +102,41 @@ main{padding:70px 0}.eyebrow{display:inline-flex;padding:7px 12px;border:1px sol
 <a href="/services">서비스</a><a href="/guide">이용 안내</a><a href="/insights">인사이트</a><a href="/notice">공지사항</a><a href="/contact">문의</a><a href="/affiliate">제휴 및 광고 고지</a><a href="/privacy">개인정보처리방침</a><a href="/terms">이용약관</a>
 </div></div></footer>
 <script>
-// 서비스별 버튼을 누르면 해당 카테고리 공지만 표시합니다.
-const categoryButtons=document.querySelectorAll('.category');
-const notices=document.querySelectorAll('.notice');
-categoryButtons.forEach(button=>{
-  button.addEventListener('click',()=>{
-    const selected=button.dataset.category;
-    categoryButtons.forEach(item=>item.classList.toggle('active',item===button));
-    notices.forEach(notice=>{
-      notice.hidden=selected!=='all'&&notice.dataset.category!==selected;
-      if(notice.hidden) notice.removeAttribute('open');
-    });
+// 서비스 카테고리별 공지만 표시합니다. 공유 링크의 ?category= 값도 지원합니다.
+const categoryButtons=[...document.querySelectorAll('.category')];
+const notices=[...document.querySelectorAll('.notice')];
+const validCategories=new Set(categoryButtons.map(button=>button.dataset.category));
+function showCategory(category, updateUrl=false){
+  const selected=validCategories.has(category)?category:'all';
+  categoryButtons.forEach(button=>{
+    const active=button.dataset.category===selected;
+    button.classList.toggle('active',active);
+    button.setAttribute('aria-pressed',String(active));
   });
-});
+  notices.forEach(notice=>{
+    notice.hidden=selected!=='all'&&notice.dataset.category!==selected;
+    if(notice.hidden)notice.open=false;
+  });
+  if(updateUrl){
+    const url=new URL(window.location.href);
+    if(selected==='all')url.searchParams.delete('category');
+    else url.searchParams.set('category',selected);
+    url.hash='';
+    window.history.replaceState(null,'',url.pathname+url.search);
+  }
+}
+categoryButtons.forEach(button=>button.addEventListener('click',()=>showCategory(button.dataset.category,true)));
+const requested=new URLSearchParams(window.location.search).get('category')||'all';
+showCategory(requested);
+// 개별 공지 링크를 열면 해당 서비스 카테고리를 자동 선택합니다.
+if(window.location.hash){
+  const target=document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+  if(target?.classList.contains('notice')){
+    showCategory(target.dataset.category);
+    target.open=true;
+    target.scrollIntoView({block:'start'});
+  }
+}
 </script>
 </body>
 </html>
