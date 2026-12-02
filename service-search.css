@@ -1,0 +1,21 @@
+/* 사이트 전체 테마와 카드 스타일을 보존하는 통합 검색 섹션 */
+.service-search{padding:0 0 74px}.portfolio-search-box{padding:30px;border:1px solid var(--line);border-radius:25px;background:var(--white);box-shadow:0 12px 34px rgba(15,23,42,.035)}
+.portfolio-search-box h2{font-size:clamp(21px,3.5vw,29px);letter-spacing:-1.2px;margin:0 0 7px}
+.portfolio-search-box>p{color:var(--muted);font-size:14px;margin:0 0 19px}
+.portfolio-search-input-wrap{display:flex;align-items:center;gap:12px;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:7px 17px}
+.portfolio-search-input-wrap:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+.portfolio-search-input-wrap svg{color:var(--blue);flex-shrink:0}
+#portfolio-search-input{min-width:0;width:100%;background:transparent;border:0;outline:0;padding:10px 0;color:var(--ink);font-size:16px}
+#portfolio-search-input::placeholder{color:var(--muted);opacity:.86}
+.portfolio-search-examples{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:15px 0 0}
+.portfolio-search-examples span{font-size:12px;color:var(--muted);font-weight:700}
+.portfolio-search-examples button{font:inherit;font-size:12px;font-weight:750;border:1px solid var(--line);border-radius:999px;padding:7px 12px;background:var(--soft);color:var(--ink);cursor:pointer}
+.portfolio-search-examples button:hover{border-color:var(--blue);color:var(--blue)}
+#portfolio-search-status{min-height:24px;color:var(--muted);font-size:12px;margin:16px 0 7px}
+#portfolio-search-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.portfolio-search-result{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--line);border-radius:13px;padding:15px;background:var(--bg);transition:border-color .15s}
+.portfolio-search-result:hover,.portfolio-search-result:focus-visible{border-color:var(--blue)}
+.portfolio-result-text{display:grid;gap:4px;min-width:0}.portfolio-result-text strong{font-size:14px;color:var(--ink)}
+.portfolio-result-text small{font-size:12px;color:var(--muted);line-height:1.5}
+.portfolio-result-source{flex-shrink:0;max-width:36%;font-size:11px;font-weight:800;color:var(--blue)}
+@media(max-width:720px){.portfolio-search-box{padding:20px}.service-search{padding:0 0 45px}#portfolio-search-results{grid-template-columns:1fr}.portfolio-result-source{max-width:38%}}
