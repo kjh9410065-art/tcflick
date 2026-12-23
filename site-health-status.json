@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-23T14:08:54.126Z",
+  "checked_at_utc": "2026-12-23T23:18:53.665Z",
   "scope": "seven public TCFLiCK-owned websites; HTTP, bot crawl readiness and browser layout",
   "google_search_console_connected": false,
   "disclaimer": "Google 인덱싱/색인 제외 건수는 Google Search Console 접속 없이 확인할 수 없습니다.",
@@ -15,8 +15,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 250,
-        "sample_elapsed_ms": 153
+        "home_elapsed_ms": 367,
+        "sample_elapsed_ms": 238
       },
       "crawl": {
         "robots_status": 200,
@@ -77,8 +77,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 228,
-        "sample_elapsed_ms": 208
+        "home_elapsed_ms": 376,
+        "sample_elapsed_ms": 364
       },
       "crawl": {
         "robots_status": 200,
@@ -139,8 +139,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 224,
-        "sample_elapsed_ms": 229
+        "home_elapsed_ms": 364,
+        "sample_elapsed_ms": 370
       },
       "crawl": {
         "robots_status": 200,
@@ -201,8 +201,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 262,
-        "sample_elapsed_ms": 296
+        "home_elapsed_ms": 377,
+        "sample_elapsed_ms": 538
       },
       "crawl": {
         "robots_status": 200,
@@ -263,14 +263,14 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 318,
-        "sample_elapsed_ms": 369
+        "home_elapsed_ms": 433,
+        "sample_elapsed_ms": 497
       },
       "crawl": {
         "robots_status": 200,
         "robots_blocks_all": false,
         "sitemap_status": 200,
-        "sitemap_urls": 2235,
+        "sitemap_urls": 2234,
         "canonical": "https://movoka.tcflick.com/",
         "homepage_noindex": false,
         "google_index_status": "unverified"
@@ -325,8 +325,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 353,
-        "sample_elapsed_ms": 392
+        "home_elapsed_ms": 570,
+        "sample_elapsed_ms": 661
       },
       "crawl": {
         "robots_status": 200,
@@ -387,8 +387,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 442,
-        "sample_elapsed_ms": 476
+        "home_elapsed_ms": 607,
+        "sample_elapsed_ms": 561
       },
       "crawl": {
         "robots_status": 200,
@@ -447,5 +447,5 @@
     "down": 0,
     "responsive_checked": 7
   },
-  "layout_checked_at_utc": "2026-12-23T14:09:12.802Z"
+  "layout_checked_at_utc": "2026-12-23T23:19:26.489Z"
 }
