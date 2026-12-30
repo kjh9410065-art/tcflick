@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-30T06:54:31.014Z",
+  "checked_at_utc": "2026-12-30T19:45:59.390Z",
   "scope": "seven public TCFLiCK-owned websites; HTTP, bot crawl readiness and browser layout",
   "google_search_console_connected": false,
   "disclaimer": "Google 인덱싱/색인 제외 건수는 Google Search Console 접속 없이 확인할 수 없습니다.",
@@ -15,8 +15,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 169,
-        "sample_elapsed_ms": 127
+        "home_elapsed_ms": 225,
+        "sample_elapsed_ms": 172
       },
       "crawl": {
         "robots_status": 200,
@@ -77,8 +77,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 172,
-        "sample_elapsed_ms": 169
+        "home_elapsed_ms": 259,
+        "sample_elapsed_ms": 253
       },
       "crawl": {
         "robots_status": 200,
@@ -139,8 +139,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 196,
-        "sample_elapsed_ms": 179
+        "home_elapsed_ms": 252,
+        "sample_elapsed_ms": 275
       },
       "crawl": {
         "robots_status": 200,
@@ -201,8 +201,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 204,
-        "sample_elapsed_ms": 277
+        "home_elapsed_ms": 255,
+        "sample_elapsed_ms": 292
       },
       "crawl": {
         "robots_status": 200,
@@ -263,8 +263,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 222,
-        "sample_elapsed_ms": 449
+        "home_elapsed_ms": 294,
+        "sample_elapsed_ms": 322
       },
       "crawl": {
         "robots_status": 200,
@@ -325,8 +325,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 264,
-        "sample_elapsed_ms": 315
+        "home_elapsed_ms": 311,
+        "sample_elapsed_ms": 370
       },
       "crawl": {
         "robots_status": 200,
@@ -387,8 +387,8 @@
         "homepage": 200,
         "googlebot": 200,
         "sample": 200,
-        "home_elapsed_ms": 318,
-        "sample_elapsed_ms": 366
+        "home_elapsed_ms": 424,
+        "sample_elapsed_ms": 582
       },
       "crawl": {
         "robots_status": 200,
@@ -447,5 +447,5 @@
     "down": 0,
     "responsive_checked": 7
   },
-  "layout_checked_at_utc": "2026-12-30T06:54:57.367Z"
+  "layout_checked_at_utc": "2026-12-30T19:46:18.510Z"
 }
